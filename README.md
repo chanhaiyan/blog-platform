@@ -54,32 +54,30 @@ Profile
 
 # Project Structure
 
-blog-platform
-│
-├── backend
-│   ├── controllers
-│   ├── models
-│   ├── routes
-│   ├── middleware
-│   └── server.js
-│
-├── frontend
-│   ├── src
-│   │   ├── components
-│   │   ├── pages
-│   │   ├── services
-│   │   ├── App.jsx
-│   │   └── main.jsx
+- blog-platform
+- backend
+  - controllers
+  - models
+  - routes
+  - middleware
+  - server.js
 
----
+
+frontend
+ - src
+    - components
+    - pages
+    - services
+    - App.jsx
+    - main.jsx
+
 
 # Installation
 
 Clone the repository
 
-git clone https://github.com/yourusername/blog-platform.git
+git clone https://github.com/haiyanng/blog-platform.git
 
----
 
 # Backend Setup
 
@@ -101,7 +99,6 @@ Run server
 
 node server.js
 
----
 
 # Frontend Setup
 
@@ -121,7 +118,6 @@ Open browser
 
 http://localhost:5173
 
----
 
 # API Endpoints
 
@@ -148,7 +144,6 @@ Comments
 POST /api/posts/:postId/comments  
 DELETE /api/comments/:id  
 
----
 
 # Future Improvements
 
@@ -158,8 +153,7 @@ DELETE /api/comments/:id
 - Add role-based authorization
 - Deploy to cloud
 
----
 
 # Author
 
-Nguyen Hai Yen + ChatGPT
+haiyanng
